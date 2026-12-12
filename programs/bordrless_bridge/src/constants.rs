@@ -10,9 +10,9 @@ pub const WRAPPER_SEED: &[u8] = b"wrapper";
 pub const WRAPPED_SEED: &[u8] = b"wrapped";
 /// `["sol-vault"]`: the lamports behind wrapped SOL.
 pub const SOL_VAULT_SEED: &[u8] = b"sol-vault";
-/// Bump of `["config"]` (`Dwf4C8tTMYwicp8cU5MYcTtMQVVJTN7W3LcXCQ1UEhMs`).
-pub const CONFIG_BUMP: u8 = 250;
-/// Bump of `["sol-vault"]` (`EAcZR2i8A6BbnKRdWuyMVDTuiNkD6qc4RkFpxUYJ9Qba`).
+/// Bump of `["config"]` (`Aar6PqCdSNJdnTM7AmeCXSJi6YqyUvY9Bagtgy3v2mwo`).
+pub const CONFIG_BUMP: u8 = 254;
+/// Bump of `["sol-vault"]` (`Mr3eewkfLKUoeGuAUMHYs4HdtSQiGBdkfuKyLwS4DX2`).
 pub const SOL_VAULT_BUMP: u8 = 255;
 /// Layout version.
 pub const VERSION: u8 = 1;
@@ -34,7 +34,7 @@ pub const ATA_PROGRAM_ID: Pubkey =
 pub const BPF_LOADER_UPGRADEABLE_ID: Pubkey =
     Pubkey::from_str_const("BPFLoaderUpgradeab1e11111111111111111111111");
 /// Name of wrapped SOL.
-pub const SOL_NAME: &str = "Bordrless SOL";
+pub const SOL_NAME: &str = "Mintvelocity SOL";
 /// Symbol of wrapped SOL.
 pub const SOL_SYMBOL: &str = "SOL";
 /// Decimals of SOL.

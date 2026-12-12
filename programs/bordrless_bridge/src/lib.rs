@@ -21,15 +21,15 @@ pub mod state;
 
 pub use instructions::*;
 
-declare_id!("CtLkuFVitoXHTa86Hfp8KmfSDfqJaMYFWr6EGmQVsKb7");
+declare_id!("AYejimLW6EkpAqrHhXSechwAHXRJNNTsxJhwiJ5RyzYP");
 
 #[cfg(not(feature = "no-entrypoint"))]
 solana_security_txt::security_txt! {
-    name: "Bordrless bridge",
-    project_url: "https://github.com/BordrlessDex/bordrless-programs",
-    contacts: "link:https://github.com/BordrlessDex/bordrless-programs/security/advisories/new",
-    policy: "https://github.com/BordrlessDex/bordrless-programs/blob/main/SECURITY.md",
-    source_code: "https://github.com/BordrlessDex/bordrless-programs"
+    name: "Mintvelocity bridge",
+    project_url: "https://github.com/seven7rees/mintvelocity-programs",
+    contacts: "link:https://github.com/seven7rees/mintvelocity-programs/security/advisories/new",
+    policy: "https://github.com/seven7rees/mintvelocity-programs/blob/main/SECURITY.md",
+    source_code: "https://github.com/seven7rees/mintvelocity-programs"
 }
 
 /// Instructions of the bridge.

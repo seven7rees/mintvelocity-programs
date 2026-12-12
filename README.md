@@ -1,4 +1,6 @@
-# Bordrless programs
+# Mintvelocity Programs
+
+Mintvelocity programs: a modified fork of the Bordrless programs (originally at https://github.com/BordrlessDex/bordrless-programs), licensed under Apache-2.0. Changes by Mintvelocity (Nov 2026): the five core programs (`bordrless_token`, `bordrless_swap`, `bordrless_launch`, `bordrless_kit`, `bordrless_bridge`) were assigned new devnet program IDs; fixed PDA addresses and bumps were re-derived; `security_txt` and `SECURITY.md` contacts were updated; token metadata names were updated to Mintvelocity SOL / Mintvelocity LP (MLP); and `programs/tests/tests/fork_addresses.rs`, `scripts/solana/check-fork-keys.sh`, and `docs/fork-devnet-record.md` were added. Not affiliated with or endorsed by Bordrless. Deployed to Solana devnet only; not audited.
 
 The on-chain side of Bordrless, on Solana: a token standard with hooks, a DEX built for them, a
 launchpad on top, and a bridge from SPL.
@@ -16,22 +18,20 @@ the [integration guides](https://github.com/BordrlessDex/bordrless-sdk/tree/main
 
 ## Program addresses
 
-The same addresses on mainnet-beta, devnet and localnet.
+Mintvelocity devnet and localnet addresses for the five core programs. `tax_hook`, `half_life`, and `bordrless_companion` keep their original addresses. These five core programs are not deployed to mainnet.
 
 | Program | Address | What |
 | --- | --- | --- |
-| `bordrless_token` | `2XoEWp8cF3kRXg74eVwPAyTFhVCAztn3V88komxAvr22` | The token standard: mints, holdings, hooks with return deltas |
-| `bordrless_swap` | `GyzKSnnEu2uN5bBRecE4XYY2enbfR2D2MtxnbJPGy7hk` | The DEX: constant-product pools, v4-style hooks, virtual reserves |
-| `bordrless_bridge` | `CtLkuFVitoXHTa86Hfp8KmfSDfqJaMYFWr6EGmQVsKb7` | SPL / Token-2022 / SOL in and out of the standard, one for one |
-| `bordrless_launch` | `1jcBymHxBjniZDhNPy51Vgm5Nz7pLUdxa9UBHc4TavC` | The launchpad: launches, fee schedule and rules as a pool hook, graduation |
-| `bordrless_kit` | `14RJQXPdJfkehit6ezktjd3xujamf8nVSKw2shKamaEH` | The launch rules as a token hook: holder rewards, max wallet, wallet locks |
+| `bordrless_token` | `2mRmv3vwGP5umHLJyg3zPiXUaD7SCrXzr3LyXRfiYFtq` | The token standard: mints, holdings, hooks with return deltas |
+| `bordrless_swap` | `5cEzXEbryi1U6ir3DXGRYp8ofPUC8AKpnHghTJGBs1n4` | The DEX: constant-product pools, v4-style hooks, virtual reserves |
+| `bordrless_bridge` | `AYejimLW6EkpAqrHhXSechwAHXRJNNTsxJhwiJ5RyzYP` | SPL / Token-2022 / SOL in and out of the standard, one for one |
+| `bordrless_launch` | `GniCJ9THvnd6caS1s2PFkengX2bqf9GUSy7nq1ntp5Rb` | The launchpad: launches, fee schedule and rules as a pool hook, graduation |
+| `bordrless_kit` | `G3PDXfFypAURafYNXg6YbUrcaTSWLVjaD4uhzZmSxZ6C` | The launch rules as a token hook: holder rewards, max wallet, wallet locks |
 | `tax_hook` | `8tjnVSreJGBRQFyDBf1SyyhBgLsdBxa2rHYh9sbxFyX7` | An example token hook: a programmable transfer fee with a wallet cap |
 | `half_life` | `53SpmtkdPWQ63mWoDeXk8P9tuwiT4ed2Wx4fwfy5NSF8` | [Half-Life](programs/half_life): an exit fee that halves every 6 hours held, burned |
 | `bordrless_companion` | `6ZUM1gWBH9hBBNoJoaVAGwSftyZ6CUda6vUZTW9MsJuo` | [Companions](docs/companions.md): a launch's creator as a program, so its fees buy back, reward holders or vest, with no keeper |
 
-Deployed to mainnet-beta on 7 Oct 2026 (the DEX, launchpad and kit upgraded and Half-Life and companions added on 8 Oct 2026). Each program embeds a `security.txt` that points back to
-this repository, and each mainnet binary is a [verified build](#verifying-the-deployments) of this
-repository: its hash is the hash of what `solana-verify build` produces here.
+The original Bordrless programs were deployed to mainnet-beta on 7 Oct 2026 (the DEX, launchpad and kit upgraded and Half-Life and companions added on 8 Oct 2026), at their original addresses, not the Mintvelocity devnet IDs above. This fork is deployed to Solana devnet only. Each upstream program embeds a `security.txt` that points back to the original repository, and each mainnet binary is a [verified build](#verifying-the-deployments) of that repository: its hash is the hash of what `solana-verify build` produces there. Mintvelocity devnet binary hashes are in [docs/fork-devnet-record.md](docs/fork-devnet-record.md).
 
 | Program | Executable hash (sha256, `solana-verify get-program-hash`) |
 | --- | --- |
@@ -85,10 +85,10 @@ scripts/solana/programs.sh idl              # anchor idl build → target/idl
 
 ## Verifying the deployments
 
-The mainnet binaries are built with [`solana-verify`](https://github.com/Ellipsis-Labs/solana-verifiable-build)
+The original Bordrless mainnet binaries are built with [`solana-verify`](https://github.com/Ellipsis-Labs/solana-verifiable-build)
 in its Agave 4.3.0 Docker image (SBPF v3), one program at a time, so anyone can rebuild them from
-this repository and compare hashes (pass an absolute path; the workspace build would also try to
-build the host-only test crate):
+the original repository and compare hashes (pass an absolute path; the workspace build would also try to
+build the host-only test crate). These checks are for the upstream mainnet programs, not this devnet fork:
 
 ```sh
 solana-verify build --arch v3 -b solanafoundation/solana-verifiable-build:4.3.0 \
@@ -97,7 +97,7 @@ solana-verify get-executable-hash target/deploy/bordrless_token.so
 solana-verify get-program-hash -u mainnet-beta 2XoEWp8cF3kRXg74eVwPAyTFhVCAztn3V88komxAvr22
 ```
 
-or check a program against this repository in one step:
+or check a program against the original repository in one step:
 
 ```sh
 solana-verify verify-from-repo -u mainnet-beta --program-id 2XoEWp8cF3kRXg74eVwPAyTFhVCAztn3V88komxAvr22 \

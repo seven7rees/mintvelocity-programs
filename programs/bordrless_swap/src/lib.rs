@@ -32,15 +32,15 @@ pub mod token;
 
 pub use instructions::*;
 
-declare_id!("GyzKSnnEu2uN5bBRecE4XYY2enbfR2D2MtxnbJPGy7hk");
+declare_id!("5cEzXEbryi1U6ir3DXGRYp8ofPUC8AKpnHghTJGBs1n4");
 
 #[cfg(not(feature = "no-entrypoint"))]
 solana_security_txt::security_txt! {
-    name: "Bordrless DEX",
-    project_url: "https://github.com/BordrlessDex/bordrless-programs",
-    contacts: "link:https://github.com/BordrlessDex/bordrless-programs/security/advisories/new",
-    policy: "https://github.com/BordrlessDex/bordrless-programs/blob/main/SECURITY.md",
-    source_code: "https://github.com/BordrlessDex/bordrless-programs"
+    name: "Mintvelocity DEX",
+    project_url: "https://github.com/seven7rees/mintvelocity-programs",
+    contacts: "link:https://github.com/seven7rees/mintvelocity-programs/security/advisories/new",
+    policy: "https://github.com/seven7rees/mintvelocity-programs/blob/main/SECURITY.md",
+    source_code: "https://github.com/seven7rees/mintvelocity-programs"
 }
 
 /// Instructions of the DEX.

@@ -29,32 +29,29 @@ members = [
 # see keys/README.md). hook_tester is a test-only program for the LiteSVM suites: it is never
 # deployed, so it has no devnet or mainnet entry and the local validator does not load it.
 [programs.localnet]
-bordrless_token = "2XoEWp8cF3kRXg74eVwPAyTFhVCAztn3V88komxAvr22"
-bordrless_swap = "GyzKSnnEu2uN5bBRecE4XYY2enbfR2D2MtxnbJPGy7hk"
-bordrless_bridge = "CtLkuFVitoXHTa86Hfp8KmfSDfqJaMYFWr6EGmQVsKb7"
-bordrless_launch = "1jcBymHxBjniZDhNPy51Vgm5Nz7pLUdxa9UBHc4TavC"
-bordrless_kit = "14RJQXPdJfkehit6ezktjd3xujamf8nVSKw2shKamaEH"
+bordrless_token = "2mRmv3vwGP5umHLJyg3zPiXUaD7SCrXzr3LyXRfiYFtq"
+bordrless_swap = "5cEzXEbryi1U6ir3DXGRYp8ofPUC8AKpnHghTJGBs1n4"
+bordrless_bridge = "AYejimLW6EkpAqrHhXSechwAHXRJNNTsxJhwiJ5RyzYP"
+bordrless_launch = "GniCJ9THvnd6caS1s2PFkengX2bqf9GUSy7nq1ntp5Rb"
+bordrless_kit = "G3PDXfFypAURafYNXg6YbUrcaTSWLVjaD4uhzZmSxZ6C"
 tax_hook = "8tjnVSreJGBRQFyDBf1SyyhBgLsdBxa2rHYh9sbxFyX7"
 half_life = "53SpmtkdPWQ63mWoDeXk8P9tuwiT4ed2Wx4fwfy5NSF8"
 hook_tester = "9xrQXAxhbRRCVfE5E7DFnxYHESmy4hrtcKpSvZUNmiWM"
 bordrless_companion = "6ZUM1gWBH9hBBNoJoaVAGwSftyZ6CUda6vUZTW9MsJuo"
 
 [programs.devnet]
-bordrless_token = "2XoEWp8cF3kRXg74eVwPAyTFhVCAztn3V88komxAvr22"
-bordrless_swap = "GyzKSnnEu2uN5bBRecE4XYY2enbfR2D2MtxnbJPGy7hk"
-bordrless_bridge = "CtLkuFVitoXHTa86Hfp8KmfSDfqJaMYFWr6EGmQVsKb7"
-bordrless_launch = "1jcBymHxBjniZDhNPy51Vgm5Nz7pLUdxa9UBHc4TavC"
-bordrless_kit = "14RJQXPdJfkehit6ezktjd3xujamf8nVSKw2shKamaEH"
+bordrless_token = "2mRmv3vwGP5umHLJyg3zPiXUaD7SCrXzr3LyXRfiYFtq"
+bordrless_swap = "5cEzXEbryi1U6ir3DXGRYp8ofPUC8AKpnHghTJGBs1n4"
+bordrless_bridge = "AYejimLW6EkpAqrHhXSechwAHXRJNNTsxJhwiJ5RyzYP"
+bordrless_launch = "GniCJ9THvnd6caS1s2PFkengX2bqf9GUSy7nq1ntp5Rb"
+bordrless_kit = "G3PDXfFypAURafYNXg6YbUrcaTSWLVjaD4uhzZmSxZ6C"
 tax_hook = "8tjnVSreJGBRQFyDBf1SyyhBgLsdBxa2rHYh9sbxFyX7"
 half_life = "53SpmtkdPWQ63mWoDeXk8P9tuwiT4ed2Wx4fwfy5NSF8"
 bordrless_companion = "6ZUM1gWBH9hBBNoJoaVAGwSftyZ6CUda6vUZTW9MsJuo"
 
+# No mainnet addresses for the five fork programs yet: mainnet needs its own keypairs, authority
+# and a reviewed cost. The original Bordrless mainnet addresses are not ours and are not listed.
 [programs.mainnet]
-bordrless_token = "2XoEWp8cF3kRXg74eVwPAyTFhVCAztn3V88komxAvr22"
-bordrless_swap = "GyzKSnnEu2uN5bBRecE4XYY2enbfR2D2MtxnbJPGy7hk"
-bordrless_bridge = "CtLkuFVitoXHTa86Hfp8KmfSDfqJaMYFWr6EGmQVsKb7"
-bordrless_launch = "1jcBymHxBjniZDhNPy51Vgm5Nz7pLUdxa9UBHc4TavC"
-bordrless_kit = "14RJQXPdJfkehit6ezktjd3xujamf8nVSKw2shKamaEH"
 tax_hook = "8tjnVSreJGBRQFyDBf1SyyhBgLsdBxa2rHYh9sbxFyX7"
 half_life = "53SpmtkdPWQ63mWoDeXk8P9tuwiT4ed2Wx4fwfy5NSF8"
 bordrless_companion = "6ZUM1gWBH9hBBNoJoaVAGwSftyZ6CUda6vUZTW9MsJuo"
