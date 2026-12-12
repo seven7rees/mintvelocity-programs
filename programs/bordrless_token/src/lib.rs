@@ -31,15 +31,15 @@ pub mod state;
 pub use instructions::*;
 pub use state::AuthorityKind;
 
-declare_id!("2XoEWp8cF3kRXg74eVwPAyTFhVCAztn3V88komxAvr22");
+declare_id!("2mRmv3vwGP5umHLJyg3zPiXUaD7SCrXzr3LyXRfiYFtq");
 
 #[cfg(not(feature = "no-entrypoint"))]
 solana_security_txt::security_txt! {
-    name: "Bordrless token standard",
-    project_url: "https://github.com/BordrlessDex/bordrless-programs",
-    contacts: "link:https://github.com/BordrlessDex/bordrless-programs/security/advisories/new",
-    policy: "https://github.com/BordrlessDex/bordrless-programs/blob/main/SECURITY.md",
-    source_code: "https://github.com/BordrlessDex/bordrless-programs"
+    name: "Mintvelocity token standard",
+    project_url: "https://github.com/seven7rees/mintvelocity-programs",
+    contacts: "link:https://github.com/seven7rees/mintvelocity-programs/security/advisories/new",
+    policy: "https://github.com/seven7rees/mintvelocity-programs/blob/main/SECURITY.md",
+    source_code: "https://github.com/seven7rees/mintvelocity-programs"
 }
 
 /// Instructions of the token standard.

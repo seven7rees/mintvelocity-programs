@@ -41,15 +41,15 @@ pub use constants::{mint_flags, modules, LAUNCH_ID};
 pub use instructions::*;
 pub use state::{HolderData, KitConfig, KitInitArgs};
 
-declare_id!("14RJQXPdJfkehit6ezktjd3xujamf8nVSKw2shKamaEH");
+declare_id!("G3PDXfFypAURafYNXg6YbUrcaTSWLVjaD4uhzZmSxZ6C");
 
 #[cfg(not(feature = "no-entrypoint"))]
 solana_security_txt::security_txt! {
-    name: "Bordrless kit",
-    project_url: "https://github.com/BordrlessDex/bordrless-programs",
-    contacts: "link:https://github.com/BordrlessDex/bordrless-programs/security/advisories/new",
-    policy: "https://github.com/BordrlessDex/bordrless-programs/blob/main/SECURITY.md",
-    source_code: "https://github.com/BordrlessDex/bordrless-programs"
+    name: "Mintvelocity kit",
+    project_url: "https://github.com/seven7rees/mintvelocity-programs",
+    contacts: "link:https://github.com/seven7rees/mintvelocity-programs/security/advisories/new",
+    policy: "https://github.com/seven7rees/mintvelocity-programs/blob/main/SECURITY.md",
+    source_code: "https://github.com/seven7rees/mintvelocity-programs"
 }
 
 /// This program's id.

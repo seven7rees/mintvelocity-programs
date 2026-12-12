@@ -36,15 +36,15 @@ pub mod state;
 
 pub use instructions::*;
 
-declare_id!("1jcBymHxBjniZDhNPy51Vgm5Nz7pLUdxa9UBHc4TavC");
+declare_id!("GniCJ9THvnd6caS1s2PFkengX2bqf9GUSy7nq1ntp5Rb");
 
 #[cfg(not(feature = "no-entrypoint"))]
 solana_security_txt::security_txt! {
-    name: "Bordrless launchpad",
-    project_url: "https://github.com/BordrlessDex/bordrless-programs",
-    contacts: "link:https://github.com/BordrlessDex/bordrless-programs/security/advisories/new",
-    policy: "https://github.com/BordrlessDex/bordrless-programs/blob/main/SECURITY.md",
-    source_code: "https://github.com/BordrlessDex/bordrless-programs"
+    name: "Mintvelocity launchpad",
+    project_url: "https://github.com/seven7rees/mintvelocity-programs",
+    contacts: "link:https://github.com/seven7rees/mintvelocity-programs/security/advisories/new",
+    policy: "https://github.com/seven7rees/mintvelocity-programs/blob/main/SECURITY.md",
+    source_code: "https://github.com/seven7rees/mintvelocity-programs"
 }
 
 /// Instructions of the launchpad.

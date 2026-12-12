@@ -677,7 +677,7 @@ mod tests {
         );
         assert_eq!(
             bordrless_kit::constants::BRIDGE_ID.to_string(),
-            "CtLkuFVitoXHTa86Hfp8KmfSDfqJaMYFWr6EGmQVsKb7"
+            "AYejimLW6EkpAqrHhXSechwAHXRJNNTsxJhwiJ5RyzYP"
         );
     }
 

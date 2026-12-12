@@ -10,7 +10,7 @@ pub const KIT_SEED: &[u8] = b"kit";
 /// `["kit-caller", mint]` under [`LAUNCH_ID`]: the only signer `init` and `graduate` accept.
 pub const KIT_CALLER_SEED: &[u8] = b"kit-caller";
 /// The launchpad (`bordrless_launch`). A constant: the kit has no crate dependency on the launch.
-pub const LAUNCH_ID: Pubkey = Pubkey::from_str_const("1jcBymHxBjniZDhNPy51Vgm5Nz7pLUdxa9UBHc4TavC");
+pub const LAUNCH_ID: Pubkey = Pubkey::from_str_const("GniCJ9THvnd6caS1s2PFkengX2bqf9GUSy7nq1ntp5Rb");
 /// The companion program (`bordrless_companion`, docs/companions.md): a launch whose creator is
 /// `PDA(["creator", mint], COMPANION_ID)` has its creator excluded like the pool. A constant: the
 /// companion depends on the kit, not the other way round (its tests check the two agree).
@@ -18,24 +18,24 @@ pub const COMPANION_ID: Pubkey =
     Pubkey::from_str_const("6ZUM1gWBH9hBBNoJoaVAGwSftyZ6CUda6vUZTW9MsJuo");
 pub const COMPANION_CREATOR_SEED: &[u8] = b"creator";
 /// The DEX (`bordrless_swap`).
-pub const SWAP_ID: Pubkey = Pubkey::from_str_const("GyzKSnnEu2uN5bBRecE4XYY2enbfR2D2MtxnbJPGy7hk");
+pub const SWAP_ID: Pubkey = Pubkey::from_str_const("5cEzXEbryi1U6ir3DXGRYp8ofPUC8AKpnHghTJGBs1n4");
 /// The bridge (`bordrless_bridge`).
 pub const BRIDGE_ID: Pubkey =
-    Pubkey::from_str_const("CtLkuFVitoXHTa86Hfp8KmfSDfqJaMYFWr6EGmQVsKb7");
+    Pubkey::from_str_const("AYejimLW6EkpAqrHhXSechwAHXRJNNTsxJhwiJ5RyzYP");
 /// The token program (`bordrless_token`).
 pub const TOKEN_ID: Pubkey = bordrless_token::ID;
 /// The token program's signer of every callback to the kit: `["hook-authority", KIT_ID]` under
 /// the token program. The token program signs each hook's callbacks with a PDA of that hook's
 /// id, so a signer another hook received and passed on in a CPI of its own is never this one.
 pub const TOKEN_HOOK_AUTHORITY: Pubkey =
-    Pubkey::from_str_const("C2Y3B3hZTesJQqLYrZ7qoaZUoRmwYWh5Qh3MuFxruouE");
+    Pubkey::from_str_const("7KZ5tCgagMdYEeRmTJxkah84VbFoLqnHuwKw4nRYseQd");
 /// The token program's event authority.
 pub const TOKEN_EVENT_AUTHORITY: Pubkey =
-    Pubkey::from_str_const("69vhpnkYjtiJgdfU7QsA5Ww7V8FWtvPcZ2r4znuyByvq");
+    Pubkey::from_str_const("2wGgiH73xsFCzj98d4gUgDUmzdk3j2kTKBAXDAfQuxyM");
 /// This program's `["hook-authority"]` PDA: it signs the token program's `write_hook_data` in
 /// `claim`.
 pub const HOOK_AUTHORITY: Pubkey =
-    Pubkey::from_str_const("2repKA1JgDkBo4AffscVee342dcBcH6c2yfpUTRrAiEN");
+    Pubkey::from_str_const("FLkJuHDgGkSpyPASwc8XBTPRFeWfifaRrif89f9H2Pjv");
 /// Bump of [`HOOK_AUTHORITY`].
 pub const HOOK_AUTHORITY_BUMP: u8 = 255;
 /// Layout version written into new accounts.

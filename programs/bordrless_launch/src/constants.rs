@@ -13,19 +13,19 @@ pub const LAUNCH_SEED: &[u8] = b"launch";
 pub const KIT_CALLER_SEED: &[u8] = bordrless_kit::constants::KIT_CALLER_SEED;
 /// `["kit", mint]` under the kit: a token's `KitConfig`.
 pub const KIT_SEED: &[u8] = bordrless_kit::constants::KIT_SEED;
-/// Bump of this program's `["hook-authority"]` (`3dfEZLdjRcpTJ4RxPzgkqnqaG2FipRdaHgRW72AL6kqL`).
-pub const HOOK_AUTHORITY_BUMP: u8 = 255;
-/// Bump of `["config"]` (`5n25iAaXFsjs4UgGQM6fCiRhaQcCVQ1L5BgyRZ7UrmaE`).
-pub const CONFIG_BUMP: u8 = 253;
+/// Bump of this program's `["hook-authority"]` (`5vLDANryJjdYY49XzG5i3vFQNaW9yqC9z48L9tLkQEjJ`).
+pub const HOOK_AUTHORITY_BUMP: u8 = 254;
+/// Bump of `["config"]` (`295DfHwzUdVTScTypSFnvmJSn6U2WZruAM79RXpjZUMh`).
+pub const CONFIG_BUMP: u8 = 254;
 /// This program's `["config"]`.
 pub const CONFIG_ADDRESS: Pubkey =
-    Pubkey::from_str_const("5n25iAaXFsjs4UgGQM6fCiRhaQcCVQ1L5BgyRZ7UrmaE");
+    Pubkey::from_str_const("295DfHwzUdVTScTypSFnvmJSn6U2WZruAM79RXpjZUMh");
 /// This program's `["hook-authority"]`: it creates launch pools and finalizes their curves.
 pub const LAUNCH_HOOK_AUTHORITY: Pubkey =
-    Pubkey::from_str_const("3dfEZLdjRcpTJ4RxPzgkqnqaG2FipRdaHgRW72AL6kqL");
+    Pubkey::from_str_const("5vLDANryJjdYY49XzG5i3vFQNaW9yqC9z48L9tLkQEjJ");
 /// The DEX's `["config"]`.
 pub const DEX_CONFIG: Pubkey =
-    Pubkey::from_str_const("2XLvgczuVACmvvjfRLLAcLwMzFHutbAAro61zZKP8fsx");
+    Pubkey::from_str_const("5Y9vyJWU3ytUKXqi68cvsYWH3nWbYTGifcxNTzkB3esM");
 /// Layout version.
 pub const VERSION: u8 = 1;
 /// Discriminator length.
@@ -48,7 +48,7 @@ pub const TOKEN_EVENT_AUTHORITY: Pubkey = bordrless_token::EVENT_AUTHORITY_AND_B
 /// DEX. The DEX signs each pool hook's callbacks with a PDA of that hook's id, so a signer another
 /// pool hook received and passes on in a CPI here is refused.
 pub const DEX_HOOK_AUTHORITY: Pubkey =
-    Pubkey::from_str_const("6Ztfr97cUewdViXDXdZUsQq4pz7MYdygvK1WijALjZ5q");
+    Pubkey::from_str_const("EKDBjYKZMDU4xzM14fLshLV2B5iXUvT8MpYqyQ65Rrys");
 /// The DEX's event authority.
 pub const DEX_EVENT_AUTHORITY: Pubkey = bordrless_swap::EVENT_AUTHORITY_AND_BUMP.0;
 /// The callbacks a launch pool subscribes to.

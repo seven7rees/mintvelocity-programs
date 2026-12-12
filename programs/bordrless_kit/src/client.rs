@@ -193,7 +193,7 @@ mod tests {
         assert_eq!(crate::KIT_ID, crate::ID);
         assert_eq!(
             crate::ID.to_string(),
-            "14RJQXPdJfkehit6ezktjd3xujamf8nVSKw2shKamaEH"
+            "G3PDXfFypAURafYNXg6YbUrcaTSWLVjaD4uhzZmSxZ6C"
         );
     }
 
